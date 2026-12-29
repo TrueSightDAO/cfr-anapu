@@ -13,15 +13,14 @@
     "service-worker.js",
     "my-trees/index.html",
     "my-trees-utils.js",
-    "payout-registration-utils.js",
     "tests/my-trees-utils.test.js",
-    "tests/payout-registration-utils.test.js",
     "tests/test_my_trees_i18n.py",
     "tests/test_nav_ui_convention.py",
     "tests/test_photo_upload_guard.py",
     "tests/test_submission_source_origin.py"
   ],
   "never_copy": ["CNAME"],
+  "cfr_owned_notes": "payout-registration-utils.js and its test are CFR-owned, not vendored: the cfr payout page submits [PAYOUT REGISTRATION] via Edgar and needs buildPayoutRegistrationEventText + derivePkHash, which the sunmint_beta copy lacks. Re-vendoring them (#16) broke the page.",
   "og_url_rewrites": {
     "index.html": ["https://sunmint.truesight.me/", "https://cfr.truesight.me/"],
     "monitor-tree-growth/index.html": ["https://sunmint.truesight.me/monitor-tree-growth/", "https://cfr.truesight.me/monitor-tree-growth/"],
